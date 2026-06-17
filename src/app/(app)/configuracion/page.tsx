@@ -39,7 +39,7 @@ import { vendedores } from "@/lib/data";
 
 const ADMIN = {
   nombre: "Federico Tubio",
-  email: "admin@nomada.ai",
+  email: "admin@bestway.com",
   rol: "Administrador",
   avatarColor: "linear-gradient(135deg,#6366f1,#a855f7)",
 };
@@ -51,7 +51,7 @@ const areas = [
     description: "Datos fiscales, marca, zona horaria y moneda de la agencia.",
     href: "/configuracion/empresa",
     tone: "from-indigo-500 to-violet-500",
-    badge: "Nómada Travel S.A.",
+    badge: "Bestway Travel S.A.",
   },
   {
     icon: Users,
@@ -130,7 +130,7 @@ export default function ConfiguracionPage() {
       </PageHeader>
 
       {/* Mi cuenta */}
-      <SectionCard title="Mi cuenta" description="Tu perfil de administrador en Nómada AI" bodyClassName="p-0">
+      <SectionCard title="Mi cuenta" description="Tu perfil de administrador en Bestway" bodyClassName="p-0">
         <div className="flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-4">
             <Avatar name={ADMIN.nombre} color={ADMIN.avatarColor} className="h-14 w-14 text-base" />
@@ -193,7 +193,7 @@ export default function ConfiguracionPage() {
 
       {/* Preferencias */}
       <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <SectionCard title="Apariencia" description="Cómo se ve Nómada AI para vos">
+        <SectionCard title="Apariencia" description="Cómo se ve Bestway para vos">
           <div className="grid grid-cols-3 gap-3">
             {(
               [

@@ -7,7 +7,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Nómada AI — Travel CRM Platform",
+  title: "Bestway — Travel CRM Platform",
   description:
     "Plataforma SaaS enterprise para agencias de viajes impulsada por IA. CRM, IA conversacional, omnicanal, remarketing y business intelligence.",
 };

@@ -59,7 +59,7 @@ const usuarios: Usuario[] = [
   {
     id: "u0",
     nombre: "Federico Tubio",
-    email: "admin@nomada.ai",
+    email: "admin@bestway.com",
     rol: "Administrador",
     avatarColor: "linear-gradient(135deg,#6366f1,#a855f7)",
     estado: "Activo",
@@ -77,7 +77,7 @@ const usuarios: Usuario[] = [
   {
     id: "u-ia",
     nombre: "Nora IA",
-    email: "nora@nomada.ai",
+    email: "nora@bestway.com",
     rol: "Agente IA",
     avatarColor: "linear-gradient(135deg,#10b981,#06b6d4)",
     estado: "Activo",
@@ -86,7 +86,7 @@ const usuarios: Usuario[] = [
   {
     id: "u-inv",
     nombre: "Renata Aguirre",
-    email: "renata@nomada.ai",
+    email: "renata@bestway.com",
     rol: "Solo lectura",
     avatarColor: "linear-gradient(135deg,#f59e0b,#ef4444)",
     estado: "Invitado",

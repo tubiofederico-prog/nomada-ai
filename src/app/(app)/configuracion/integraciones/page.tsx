@@ -50,7 +50,7 @@ const INTEGRACIONES: Integracion[] = [
   { id: "gcal", nombre: "Google Calendar", descripcion: "Agendá llamadas y seguimientos directo en el calendario.", categoria: "Otros", initial: "C", color: "#6366f1", conectado: false },
   { id: "mercadopago", nombre: "Mercado Pago", descripcion: "Cobrá señas y reservas con links de pago automáticos.", categoria: "Pagos", initial: "MP", color: "#06b6d4", conectado: true, ultimaSync: "hace 30 min" },
   { id: "stripe", nombre: "Stripe", descripcion: "Procesá pagos internacionales en múltiples monedas.", categoria: "Pagos", initial: "S", color: "#8b5cf6", conectado: false },
-  { id: "zapier", nombre: "Zapier", descripcion: "Conectá Nómada AI con +5.000 apps sin código.", categoria: "Otros", initial: "Z", color: "#f59e0b", conectado: false },
+  { id: "zapier", nombre: "Zapier", descripcion: "Conectá Bestway con +5.000 apps sin código.", categoria: "Otros", initial: "Z", color: "#f59e0b", conectado: false },
   { id: "webhooks", nombre: "Webhooks", descripcion: "Recibí eventos en tiempo real en tu propio endpoint.", categoria: "Otros", initial: "{}", color: "#64748b", conectado: true, ultimaSync: "hace 5 min" },
 ];
 
@@ -78,7 +78,7 @@ export default function IntegracionesPage() {
     <div>
       <PageHeader
         title="Integraciones"
-        description="Conectá Nómada AI con tus canales, CRM, pasarelas de pago y herramientas"
+        description="Conectá Bestway con tus canales, CRM, pasarelas de pago y herramientas"
       >
         <Link href="/configuracion">
           <Button variant="outline" size="sm">
@@ -203,7 +203,7 @@ export default function IntegracionesPage() {
               <div className="space-y-1.5">
                 <Label>Webhook URL</Label>
                 <div className="flex gap-2">
-                  <Input readOnly defaultValue={`https://api.nomada.ai/webhooks/${configuring.id}`} className="font-mono text-xs" />
+                  <Input readOnly defaultValue={`https://api.bestway.com/webhooks/${configuring.id}`} className="font-mono text-xs" />
                   <Button variant="outline" size="icon">
                     <Copy className="h-4 w-4" />
                   </Button>

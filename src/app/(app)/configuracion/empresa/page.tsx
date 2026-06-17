@@ -107,11 +107,11 @@ export default function EmpresaPage() {
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div className="space-y-1.5">
                 <Label>Razón social</Label>
-                <Input defaultValue="Nómada Travel S.A." />
+                <Input defaultValue="Bestway Travel S.A." />
               </div>
               <div className="space-y-1.5">
                 <Label>Nombre comercial</Label>
-                <Input defaultValue="Nómada AI" />
+                <Input defaultValue="Bestway" />
               </div>
               <div className="space-y-1.5">
                 <Label>CUIT / RUT</Label>
@@ -135,11 +135,11 @@ export default function EmpresaPage() {
               </div>
               <div className="space-y-1.5">
                 <Label>Email de contacto</Label>
-                <Input type="email" defaultValue="hola@nomada.ai" />
+                <Input type="email" defaultValue="hola@bestway.com" />
               </div>
               <div className="space-y-1.5">
                 <Label>Sitio web</Label>
-                <Input defaultValue="https://nomada.ai" />
+                <Input defaultValue="https://bestway.com" />
               </div>
               <div className="space-y-1.5">
                 <Label>Legajo de agencia (EVT)</Label>
@@ -198,7 +198,7 @@ export default function EmpresaPage() {
         {/* FACTURACIÓN */}
         <TabsContent value="facturacion">
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-            <SectionCard className="lg:col-span-2" title="Plan actual" description="Tu suscripción a Nómada AI">
+            <SectionCard className="lg:col-span-2" title="Plan actual" description="Tu suscripción a Bestway">
               <div className="flex flex-col gap-4 rounded-xl border border-primary/30 bg-primary/5 p-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <div className="flex items-center gap-2">
@@ -270,7 +270,7 @@ export default function EmpresaPage() {
               <div className="mt-4 space-y-1.5 border-t border-border pt-4 text-sm">
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Email de facturación</span>
-                  <span className="font-medium">finanzas@nomada.ai</span>
+                  <span className="font-medium">finanzas@bestway.com</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Próximo cargo</span>
@@ -375,8 +375,8 @@ export default function EmpresaPage() {
                     <Building2 className="h-5 w-5" />
                   </div>
                   <div>
-                    <p className="font-bold">Nómada AI</p>
-                    <p className="text-xs text-muted-foreground">Nómada Travel S.A.</p>
+                    <p className="font-bold">Bestway</p>
+                    <p className="text-xs text-muted-foreground">Bestway Travel S.A.</p>
                   </div>
                 </div>
                 <div className="mt-5 flex flex-wrap gap-2">

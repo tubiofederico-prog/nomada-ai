@@ -1,5 +1,5 @@
 // ============================================================================
-// Nómada AI — Datos mock del módulo Scraping (deterministas, sin backend)
+// Bestway — Datos mock del módulo Scraping (deterministas, sin backend)
 // ============================================================================
 // Scraping de tarifas de operadores turísticos. Todo simulado y reproducible
 // para evitar mismatches de hidratación (SSR === CSR).

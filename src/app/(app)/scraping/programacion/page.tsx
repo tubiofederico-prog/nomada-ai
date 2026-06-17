@@ -244,7 +244,7 @@ export default function ProgramacionPage() {
             </div>
             <div className="flex items-center gap-2 rounded-lg bg-muted/50 p-3 text-xs text-muted-foreground">
               <Bell className="h-4 w-4 shrink-0" />
-              Las alertas se envían a operaciones@nomada.ai
+              Las alertas se envían a operaciones@bestway.com
             </div>
           </SectionCard>
         </div>

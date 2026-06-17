@@ -1,5 +1,5 @@
 // ============================================================================
-// Nómada AI — Capa de datos mock (determinística, sin backend)
+// Bestway — Capa de datos mock (determinística, sin backend)
 // ============================================================================
 
 // Seeded PRNG (mulberry32) para que SSR y CSR generen exactamente los mismos
@@ -237,11 +237,11 @@ const HOTEL_PREFIX = ["Grand","Hotel","Resort","Hilton","Meliá","NH","Sheraton"
 const HOTEL_SUFFIX = ["Beach","Resort & Spa","Palace","Suites","Premium","Garden","Bay","Towers","Boutique","Collection","Real","Plaza"];
 
 const VENDEDORES: Vendedor[] = [
-  { id: "v1", nombre: "Lucía Fernández", email: "lucia@nomada.ai", rol: "Senior Travel Advisor", avatarColor: "linear-gradient(135deg,#6366f1,#a855f7)", leadsAsignados: 412, conversion: 34.2, ventasMes: 38, ingresosMes: 142800, rating: 4.9, estado: "Activo", tiempoRespuesta: "2.1 min" },
-  { id: "v2", nombre: "Martín Rossi", email: "martin@nomada.ai", rol: "Travel Advisor", avatarColor: "linear-gradient(135deg,#0ea5e9,#22d3ee)", leadsAsignados: 388, conversion: 28.7, ventasMes: 31, ingresosMes: 118400, rating: 4.7, estado: "Activo", tiempoRespuesta: "3.4 min" },
-  { id: "v3", nombre: "Camila Duarte", email: "camila@nomada.ai", rol: "Senior Travel Advisor", avatarColor: "linear-gradient(135deg,#ec4899,#f43f5e)", leadsAsignados: 401, conversion: 31.5, ventasMes: 35, ingresosMes: 131200, rating: 4.8, estado: "Ausente", tiempoRespuesta: "2.8 min" },
-  { id: "v4", nombre: "Diego Salinas", email: "diego@nomada.ai", rol: "Travel Advisor", avatarColor: "linear-gradient(135deg,#16a34a,#22c55e)", leadsAsignados: 356, conversion: 25.9, ventasMes: 27, ingresosMes: 96700, rating: 4.5, estado: "Activo", tiempoRespuesta: "4.2 min" },
-  { id: "v5", nombre: "Valentina Ortiz", email: "valentina@nomada.ai", rol: "Junior Travel Advisor", avatarColor: "linear-gradient(135deg,#f59e0b,#f97316)", leadsAsignados: 298, conversion: 22.3, ventasMes: 21, ingresosMes: 71500, rating: 4.4, estado: "Offline", tiempoRespuesta: "5.6 min" },
+  { id: "v1", nombre: "Lucía Fernández", email: "lucia@bestway.com", rol: "Senior Travel Advisor", avatarColor: "linear-gradient(135deg,#6366f1,#a855f7)", leadsAsignados: 412, conversion: 34.2, ventasMes: 38, ingresosMes: 142800, rating: 4.9, estado: "Activo", tiempoRespuesta: "2.1 min" },
+  { id: "v2", nombre: "Martín Rossi", email: "martin@bestway.com", rol: "Travel Advisor", avatarColor: "linear-gradient(135deg,#0ea5e9,#22d3ee)", leadsAsignados: 388, conversion: 28.7, ventasMes: 31, ingresosMes: 118400, rating: 4.7, estado: "Activo", tiempoRespuesta: "3.4 min" },
+  { id: "v3", nombre: "Camila Duarte", email: "camila@bestway.com", rol: "Senior Travel Advisor", avatarColor: "linear-gradient(135deg,#ec4899,#f43f5e)", leadsAsignados: 401, conversion: 31.5, ventasMes: 35, ingresosMes: 131200, rating: 4.8, estado: "Ausente", tiempoRespuesta: "2.8 min" },
+  { id: "v4", nombre: "Diego Salinas", email: "diego@bestway.com", rol: "Travel Advisor", avatarColor: "linear-gradient(135deg,#16a34a,#22c55e)", leadsAsignados: 356, conversion: 25.9, ventasMes: 27, ingresosMes: 96700, rating: 4.5, estado: "Activo", tiempoRespuesta: "4.2 min" },
+  { id: "v5", nombre: "Valentina Ortiz", email: "valentina@bestway.com", rol: "Junior Travel Advisor", avatarColor: "linear-gradient(135deg,#f59e0b,#f97316)", leadsAsignados: 298, conversion: 22.3, ventasMes: 21, ingresosMes: 71500, rating: 4.4, estado: "Offline", tiempoRespuesta: "5.6 min" },
 ];
 
 const STATUS_WEIGHTS: { v: LeadStatus; w: number }[] = [

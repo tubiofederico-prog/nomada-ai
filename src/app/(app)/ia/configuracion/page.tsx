@@ -72,7 +72,7 @@ const REGLAS_INICIALES = [
 ];
 
 const RESPUESTAS_INICIALES = [
-  { id: 1, titulo: "Saludo inicial", texto: "¡Hola! 👋 Soy Nora, tu asesora virtual de Nómada. ¿A qué destino te gustaría viajar?" },
+  { id: 1, titulo: "Saludo inicial", texto: "¡Hola! 👋 Soy Nora, tu asesora virtual de Bestway. ¿A qué destino te gustaría viajar?" },
   { id: 2, titulo: "Consulta de financiación", texto: "Ofrecemos hasta 12 cuotas sin interés con tarjetas seleccionadas 💳. ¿Querés que te arme una cotización?" },
   { id: 3, titulo: "Pedido de fechas", texto: "¡Genial! ¿Para qué fechas estás pensando viajar y cuántas personas serían?" },
   { id: 4, titulo: "Cierre / derivación", texto: "Perfecto, derivo tu consulta a un asesor para cerrar los detalles. ¡En breve te contactan! 🙌" },
@@ -86,7 +86,7 @@ export default function ConfiguracionIAPage() {
   const [tono, setTono] = useState(TONOS[0]);
   const [idioma, setIdioma] = useState(IDIOMAS[0]);
   const [prompt, setPrompt] = useState(
-    "Sos Nora, la asesora virtual de Nómada AI, una agencia de viajes premium. Tu objetivo es entender la necesidad del cliente, calificar el lead (destino, fechas, viajeros, presupuesto) y avanzar hacia una cotización. Sé cálida, resolutiva y honesta. Nunca inventes precios ni disponibilidad.",
+    "Sos Nora, la asesora virtual de Bestway, una agencia de viajes premium. Tu objetivo es entender la necesidad del cliente, calificar el lead (destino, fechas, viajeros, presupuesto) y avanzar hacia una cotización. Sé cálida, resolutiva y honesta. Nunca inventes precios ni disponibilidad.",
   );
   const [formalidad, setFormalidad] = useState(40);
   const [empatia, setEmpatia] = useState(85);
@@ -202,7 +202,7 @@ export default function ConfiguracionIAPage() {
                 </div>
               </div>
               <div className="mt-4 rounded-2xl rounded-tl-sm border border-border bg-muted/40 p-3 text-sm">
-                ¡Hola! 👋 Soy {nombre}, tu asesora virtual de Nómada. Contame, ¿a qué destino soñás con viajar?
+                ¡Hola! 👋 Soy {nombre}, tu asesora virtual de Bestway. Contame, ¿a qué destino soñás con viajar?
               </div>
               <div className="mt-4 space-y-2 text-xs text-muted-foreground">
                 <div className="flex justify-between"><span>Idioma</span><span className="font-medium text-foreground">{idioma}</span></div>

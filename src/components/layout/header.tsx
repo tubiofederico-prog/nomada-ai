@@ -65,7 +65,7 @@ export function Header({
       {/* Breadcrumbs */}
       <nav className="hidden items-center gap-1.5 text-sm md:flex">
         <Link href="/dashboard" className="text-muted-foreground hover:text-foreground">
-          Nómada
+          Bestway
         </Link>
         {crumbs.map((c, i) => (
           <React.Fragment key={c.href}>
@@ -162,7 +162,7 @@ export function Header({
             <Avatar name="Federico Tubio" />
             <div className="leading-tight">
               <p className="text-sm font-medium">Federico Tubio</p>
-              <p className="text-xs text-muted-foreground">admin@nomada.ai</p>
+              <p className="text-xs text-muted-foreground">admin@bestway.com</p>
             </div>
           </div>
           <DropdownSeparator />

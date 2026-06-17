@@ -45,7 +45,7 @@ export function Sidebar({
           </div>
           {!collapsed && (
             <div className="flex flex-col leading-none">
-              <span className="text-[15px] font-bold tracking-tight text-white">Nómada AI</span>
+              <span className="text-[15px] font-bold tracking-tight text-white">Bestway</span>
               <span className="text-[10px] font-medium text-slate-400">Travel CRM Platform</span>
             </div>
           )}

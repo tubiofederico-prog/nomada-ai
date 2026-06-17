@@ -227,7 +227,7 @@ export default function CampaniaDetallePage() {
         <SectionCard title="Vista previa del mensaje" description={`Plantilla enviada por ${c.canal}`}>
           <div className="rounded-xl bg-muted/40 p-4">
             <div className="mb-2 flex items-center gap-2 text-xs text-muted-foreground">
-              <Smartphone className="h-3.5 w-3.5" /> {c.canal} · Nómada AI
+              <Smartphone className="h-3.5 w-3.5" /> {c.canal} · Bestway
             </div>
             <div
               className="max-w-[85%] rounded-2xl rounded-tl-sm px-3.5 py-2.5 text-sm text-white shadow-sm"

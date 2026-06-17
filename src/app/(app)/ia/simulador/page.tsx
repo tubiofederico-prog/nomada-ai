@@ -34,7 +34,7 @@ interface Msg {
 const ahora = () => new Date().toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
 
 const SEED: Msg[] = [
-  { id: 1, rol: "ia", texto: "¡Hola! 👋 Soy Nora, tu asesora virtual de Nómada. ¿A qué destino soñás con viajar?", hora: "10:02" },
+  { id: 1, rol: "ia", texto: "¡Hola! 👋 Soy Nora, tu asesora virtual de Bestway. ¿A qué destino soñás con viajar?", hora: "10:02" },
   { id: 2, rol: "lead", texto: "Hola! Estaba viendo Cancún para fin de año", hora: "10:03" },
   { id: 3, rol: "ia", texto: "¡Excelente elección! 🏝️ Para Cancún tenemos paquetes all inclusive desde USD 1.450 por persona, con aéreo + hotel + traslados. ¿Para cuántas personas y qué fechas estás pensando?", hora: "10:03" },
 ];

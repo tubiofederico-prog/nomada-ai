@@ -69,10 +69,10 @@ interface Programado {
 }
 
 const PROGRAMADOS_INIT: Programado[] = [
-  { id: "s1", reporte: "Ventas", frecuencia: "Diario", formato: "PDF", destinatarios: ["direccion@nomada.ai", "ventas@nomada.ai"], proxima: "2026-06-17", activo: true },
-  { id: "s2", reporte: "Leads", frecuencia: "Semanal", formato: "Excel", destinatarios: ["marketing@nomada.ai"], proxima: "2026-06-22", activo: true },
-  { id: "s3", reporte: "Vendedores", frecuencia: "Mensual", formato: "PDF", destinatarios: ["rrhh@nomada.ai", "direccion@nomada.ai"], proxima: "2026-07-01", activo: true },
-  { id: "s4", reporte: "Conversaciones", frecuencia: "Semanal", formato: "CSV", destinatarios: ["operaciones@nomada.ai"], proxima: "2026-06-21", activo: false },
+  { id: "s1", reporte: "Ventas", frecuencia: "Diario", formato: "PDF", destinatarios: ["direccion@bestway.com", "ventas@bestway.com"], proxima: "2026-06-17", activo: true },
+  { id: "s2", reporte: "Leads", frecuencia: "Semanal", formato: "Excel", destinatarios: ["marketing@bestway.com"], proxima: "2026-06-22", activo: true },
+  { id: "s3", reporte: "Vendedores", frecuencia: "Mensual", formato: "PDF", destinatarios: ["rrhh@bestway.com", "direccion@bestway.com"], proxima: "2026-07-01", activo: true },
+  { id: "s4", reporte: "Conversaciones", frecuencia: "Semanal", formato: "CSV", destinatarios: ["operaciones@bestway.com"], proxima: "2026-06-21", activo: false },
 ];
 
 const freqVariant: Record<string, string> = { Diario: "success", Semanal: "info", Mensual: "purple" };
@@ -328,7 +328,7 @@ function NuevoProgramadoDialog({
           <Input
             value={emails}
             onChange={(e) => setEmails(e.target.value)}
-            placeholder="direccion@nomada.ai, ventas@nomada.ai"
+            placeholder="direccion@bestway.com, ventas@bestway.com"
           />
         </div>
         <div className="flex items-center justify-between rounded-lg border border-border p-3">
@@ -353,7 +353,7 @@ function NuevoProgramadoDialog({
               formato,
               destinatarios: emails.split(",").map((e) => e.trim()).filter(Boolean).length
                 ? emails.split(",").map((e) => e.trim()).filter(Boolean)
-                : ["direccion@nomada.ai"],
+                : ["direccion@bestway.com"],
               proxima: "2026-06-23",
               activo,
             })

@@ -79,7 +79,7 @@ export default function IADashboardPage() {
     <div>
       <PageHeader
         title="IA Conversacional"
-        description="Nora · asistente virtual de Nómada AI · rendimiento y supervisión en tiempo real"
+        description="Nora · asistente virtual de Bestway · rendimiento y supervisión en tiempo real"
       >
         <Link href="/ia/conocimiento">
           <Button variant="outline" size="sm">
